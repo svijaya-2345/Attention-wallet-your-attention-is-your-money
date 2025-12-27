@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Welcome, <span id="kid"></span> 👋</h2>
+
+<div class="card">
+  <h3>💰 Tokens</h3>
+  <p id="tokens">0</p>
+</div>
+
+<div class="card">
+  <h3>🎯 Earn Tokens</h3>
+  <button onclick="earn(10)">📖 Reading</button>
+  <button onclick="earn(15)">📝 Homework</button>
+  <button onclick="earn(10)">🚶 Walking</button>
+  <button onclick="earn(20)">👨‍👩‍👧 Family Time</button>
+</div>
+
+<div class="card">
+  <h3>📱 Spend Tokens</h3>
+  <select id="app">
+    <option value="5">YouTube / Reels (5)</option>
+    <option value="4">Instagram (4)</option>
+    <option value="3">Games (3)</option>
+    <option value="1">Learning Apps (1)</option>
+  </select>
+  <input type="number" id="minutes" placeholder="Minutes">
+  <button onclick="spend()">Use App</button>
+</div>
+
+<div class="card">
+  <h3>📈 Attention Dashboard</h3>
+  <p>Most Attention Spent On:</p>
+  <strong id="topApp">None</strong>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

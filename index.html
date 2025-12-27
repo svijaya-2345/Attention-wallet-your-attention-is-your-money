@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Attention Wallet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="center">
+
+  <h1>🧠 Attention Wallet</h1>
+  <p>Your Attention = Your Money</p>
+
+  <input type="text" id="name" placeholder="Enter Kid Name">
+  <br><br>
+  <button onclick="start()">Start</button>
+
+  <script>
+    function start() {
+      let name = document.getElementById("name").value;
+      localStorage.setItem("kidName", name);
+      localStorage.setItem("tokens", 100);
+      window.location.href = "dashboard.html";
+    }
+  </script>
+
+</body>
+</html>
